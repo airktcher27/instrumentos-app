@@ -1,0 +1,11 @@
+{
+  "name": "Instrumentos · validados en Colombia",
+  "short_name": "Instrumentos",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#1a1d18",
+  "theme_color": "#1a1d18",
+  "lang": "es",
+  "icons": [{ "src": "img/icono.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}

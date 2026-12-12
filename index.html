@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="es" data-estilo="sereno" data-modo="oscuro" data-tema="oscuro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Instrumentos</title>
+  <meta name="description" content="Banco de instrumentos psicológicos validados en Colombia">
+  <meta name="theme-color" content="#1a1d18">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="img/icono.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" id="fuentes-estilo" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;600;700&display=swap">
+  <script>
+    // Aplica estilo y modo antes de pintar para que no parpadee. "negro" es el oscuro con fondo negro puro (OLED).
+    try {
+      const FUENTES = {
+        sereno: "family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Manrope:wght@400;500;600;700",
+        daylight: "family=Outfit:wght@300;400;500;600",
+        panel: "family=Space+Grotesk:wght@400;500;600;700&family=DotGothic16",
+        gatitos: "family=Fredoka:wght@400;500;600;700&family=Nunito:wght@400;600;700;800",
+        tinta: "family=Montserrat:wght@500;600;700;800&family=Nunito:wght@400;600;700;800",
+      };
+      const a = JSON.parse(localStorage.getItem("instrumentos:apariencia") || "{}");
+      const raiz = document.documentElement;
+      const pedido = a.estilo || localStorage.getItem("apps:estilo");
+      const estilo = FUENTES[pedido] ? pedido : "sereno";
+      const modo = a.tema === "claro" || a.tema === "oscuro" || a.tema === "negro" ? a.tema
+        : (matchMedia("(prefers-color-scheme: light)").matches ? "claro" : "oscuro");
+      raiz.dataset.estilo = estilo;
+      raiz.dataset.modo = modo;
+      raiz.dataset.tema = modo === "claro" ? "claro" : "oscuro";
+      document.getElementById("fuentes-estilo").href = "https://fonts.googleapis.com/css2?" + FUENTES[estilo] + "&display=swap";
+      if (a.fondo) document.querySelector('meta[name="theme-color"]').setAttribute("content", a.fondo);
+    } catch {}
+  </script>
+  <link rel="stylesheet" href="css/temas.css?v=0.1.0">
+  <link rel="stylesheet" href="css/base.css?v=0.1.0">
+  <link rel="stylesheet" href="css/estilos.css?v=0.1.0">
+  <link rel="stylesheet" href="css/gatitos.css?v=0.1.0">
+</head>
+<body>
+  <header class="barra">
+    <a class="marca" href="#catalogo" style="text-decoration:none;color:inherit">
+      <span class="marca-icono" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M4 5h4v14H4zM10 5h4v14h-4zM16.5 5.5l3.5-.8 3 13.6-3.5.8z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none" transform="translate(-1 0)"/></svg></span>
+      <span class="marca-texto">Instrumentos</span>
+    </a>
+    <nav class="pestanas" aria-label="Secciones">
+      <a href="#catalogo" data-vista="catalogo">Catálogo</a>
+      <a href="#revisar" data-vista="revisar">Por revisar <span id="cuenta-revisar" class="contador"></span></a>
+      <a href="#editar" data-vista="editar">Agregar</a>
+    </nav>
+    <div class="espaciador"></div>
+    <button id="boton-sync" class="boton fantasma estado-sync" data-estado="sin-configurar" title="Sincronización">
+      <span class="punto"></span><span class="texto">Sin conectar</span>
+    </button>
+    <button id="boton-ajustes" class="boton boton-icono" title="Ajustes" aria-label="Ajustes">⚙︎</button>
+  </header>
+
+  <main id="principal">
+    <div id="avisos"></div>
+
+    <section id="vista-catalogo" class="vista" hidden>
+      <div class="tarjeta destacada">
+        <div class="decorado" aria-hidden="true"></div>
+        <span class="etiqueta-destacada">Banco de instrumentos</span>
+        <h1 class="destacada-titulo">Validados en Colombia</h1>
+        <p>Pruebas psicológicas con su validación colombiana: muestra, confiabilidad, punto de corte, baremos y licencia. Cada cifra trae su referencia; lo que no se ha comprobado queda vacío.</p>
+        <div class="cifras" id="cifras"></div>
+      </div>
+      <div class="buscador">
+        <input type="search" id="buscar" placeholder="Busca por prueba, constructo, ciudad o autor…" autocomplete="off" aria-label="Buscar">
+        <select id="orden" class="selector" aria-label="Ordenar">
+          <option value="nombre">A a Z</option>
+          <option value="reciente">Validación más reciente</option>
+          <option value="muestra">Muestra más grande</option>
+        </select>
+      </div>
+      <div class="chips" id="chips-area"></div>
+      <div class="filtros-extra">
+        <select id="filtro-acceso" class="selector" aria-label="Licencia">
+          <option value="">Cualquier licencia</option>
+          <option value="libre">Uso libre</option>
+          <option value="comercial">Comercial</option>
+          <option value="restringido">Restringido</option>
+          <option value="sin">Licencia sin comprobar</option>
+        </select>
+        <label><input type="checkbox" id="filtro-baremos"> Con baremos colombianos</label>
+        <label><input type="checkbox" id="filtro-corte"> Con punto de corte</label>
+        <label><input type="checkbox" id="filtro-favoritos"> Solo favoritos</label>
+      </div>
+      <p class="resultado-cuenta" id="resultado-cuenta"></p>
+      <div class="rejilla" id="lista"></div>
+    </section>
+
+    <section id="vista-ficha" class="vista" hidden>
+      <a class="enlace volver" href="#catalogo">← Catálogo</a>
+      <div id="ficha"></div>
+    </section>
+
+    <section id="vista-revisar" class="vista" hidden>
+      <div class="cabeza-vista">
+        <h1>Por revisar</h1>
+        <div class="espaciador"></div>
+        <a class="boton" href="https://github.com/airktcher27/instrumentos-app/actions/workflows/buscar.yml" target="_blank" rel="noopener">Buscar ahora en GitHub ↗</a>
+      </div>
+      <p class="ayuda-chica">Artículos que el buscador encontró cada lunes en OpenAlex (que incluye SciELO y Redalyc), SciELO y el repositorio de la UNAL. Las cifras marcadas como <span class="pista">pista</span> salen del resumen de forma automática: compruébalas en el artículo antes de pasarlas al catálogo.</p>
+      <div class="estado-fuentes" id="estado-fuentes"></div>
+      <div class="lista-candidatos" id="candidatos"></div>
+    </section>
+
+    <section id="vista-editar" class="vista" hidden>
+      <div id="editor" class="editor"></div>
+    </section>
+  </main>
+
+  <dialog id="dialogo-ajustes">
+    <div class="dialogo-cuerpo">
+      <h2>Ajustes</h2>
+      <div class="ajustes-seccion">
+        <h3>Estilo</h3>
+        <div class="estilos-opciones" id="opciones-estilo"></div>
+      </div>
+      <div class="ajustes-seccion">
+        <h3>Modo <span class="sutil">(en este dispositivo)</span></h3>
+        <div class="segmentado" id="opciones-tema">
+          <button type="button" data-tema="auto">Automático</button>
+          <button type="button" data-tema="claro">Claro</button>
+          <button type="button" data-tema="oscuro">Oscuro</button>
+          <button type="button" data-tema="negro">Negro</button>
+        </div>
+      </div>
+      <div class="ajustes-seccion">
+        <h3>Exportar el catálogo</h3>
+        <p class="info-sync">Incluye lo que agregaste o corregiste tú. El JSON tiene el mismo formato que <code>datos/catalogo.json</code>, por si quieres subir tus aportes al repo.</p>
+        <div class="botones-fila">
+          <button type="button" class="boton" id="boton-csv">Tabla (.csv)</button>
+          <button type="button" class="boton" id="boton-json">Catálogo (.json)</button>
+        </div>
+      </div>
+      <div class="ajustes-seccion">
+        <h3>Sincronización</h3>
+        <p class="info-sync">Guarda tus favoritos, notas e instrumentos agregados en tu repo privado <code>instrumentos-datos</code>, cifrados.</p>
+        <p class="info-sync" id="info-sync"></p>
+        <div class="botones-fila" id="botones-sync"></div>
+      </div>
+      <div class="ajustes-seccion">
+        <h3>Respaldo</h3>
+        <div class="botones-fila">
+          <button type="button" class="boton" id="boton-exportar">Descargar respaldo (.json)</button>
+          <label class="boton">Restaurar respaldo<input type="file" id="archivo-importar" accept=".json,application/json" hidden></label>
+        </div>
+      </div>
+      <p class="ayuda" style="margin:0">Instrumentos · versión <span id="version"></span> · catálogo del <span id="fecha-catalogo"></span></p>
+    </div>
+    <div class="dialogo-pie"><button type="button" class="boton primario" data-cerrar>Listo</button></div>
+  </dialog>
+
+  <dialog id="dialogo-conectar">
+    <form method="dialog" id="form-conectar">
+      <div class="dialogo-cuerpo">
+        <h2>Conectar con GitHub</h2>
+        <div class="fila-campos">
+          <label class="campo"><span>Tu usuario de GitHub</span><input type="text" name="usuario" required autocomplete="username" autocapitalize="off" spellcheck="false" value="airktcher27"></label>
+          <label class="campo"><span>Repo de datos (privado)</span><input type="text" name="repo" required value="instrumentos-datos" autocapitalize="off" spellcheck="false"></label>
+        </div>
+        <label class="campo"><span>Token (fine-grained)</span><input type="password" name="token" required autocomplete="off" spellcheck="false">
+          <div class="ayuda">Solo con permiso <b>Contents: Read and write</b> sobre el repo de datos.</div></label>
+        <p class="ayuda">Después te pido la contraseña de cifrado.</p>
+        <p class="error-form" id="error-conectar"></p>
+      </div>
+      <div class="dialogo-pie">
+        <button type="button" class="boton" data-cerrar>Cancelar</button>
+        <button type="submit" class="boton primario" value="ok" id="boton-conectar-ok">Conectar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dialogo-desbloquear">
+    <form method="dialog" id="form-desbloquear">
+      <div class="dialogo-cuerpo">
+        <h2 id="titulo-contrasena">Escribe tu contraseña de cifrado</h2>
+        <p class="info-sync" id="texto-contrasena"></p>
+        <label class="campo"><span>Contraseña</span><input type="password" name="contrasena" required autocomplete="current-password"></label>
+        <label class="campo oculto" id="repetir-contrasena"><span>Repítela</span><input type="password" name="repetir" autocomplete="new-password"></label>
+        <p class="ayuda">Queda guardada de forma protegida en este dispositivo: no se vuelve a pedir.</p>
+        <p class="error-form" id="error-desbloquear"></p>
+      </div>
+      <div class="dialogo-pie">
+        <button type="button" class="boton" data-cerrar>Ahora no</button>
+        <button type="submit" class="boton primario" value="ok">Continuar</button>
+      </div>
+    </form>
+  </dialog>
+
+
+  <script type="module" src="js/app.js?v=0.1.0"></script>
+</body>
+</html>

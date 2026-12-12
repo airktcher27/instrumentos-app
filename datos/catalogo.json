@@ -1,0 +1,846 @@
+{
+ "esquema": 1,
+ "actualizado": "2026-12-12",
+ "nota": "Cada cifra se leyó en la fuente indicada en fuente_datos. Lo que no se pudo comprobar queda en null. 'acceso' solo se llena cuando una página oficial o del autor dice la licencia.",
+ "instrumentos": [
+  {
+   "id": "aaq-ii",
+   "nombre": "Cuestionario de Aceptación y Acción-II",
+   "sigla": "AAQ-II",
+   "constructo": "Evitación experiencial / inflexibilidad psicológica",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Ruiz, F. J., Suárez-Falcón, J. C., Cárdenas-Sierra, S., et al. (2016). Psychometric properties of the Acceptance and Action Questionnaire–II in Colombia. The Psychological Record, 66, 429-437.",
+     "doi": "10.1007/s40732-016-0183-2",
+     "url": "https://link.springer.com/doi/10.1007/s40732-016-0183-2",
+     "anio": 2016,
+     "ciudad": null,
+     "poblacion": "Estudiantes universitarios, población general y muestra clínica colombianas",
+     "n": 1759,
+     "edad": null,
+     "confiabilidad": "α de Cronbach entre 0,88 y 0,91 en las distintas muestras",
+     "validez": "El modelo de un factor de la escala original mostró buen ajuste a los datos.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Resumen en la página de Springer",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "La página de Springer solo muestra los tres primeros autores; completar la lista de autores con el PDF antes de citar."
+  },
+  {
+   "id": "apgar-familiar",
+   "nombre": "APGAR familiar",
+   "sigla": "APGAR familiar",
+   "constructo": "Funcionalidad familiar percibida",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Campo-Arias, A. y Caballero-Domínguez, C. C. (2021). Confirmatory factor analysis of the family APGAR questionnaire. Revista Colombiana de Psiquiatría (English Edition), 50(4), 234-237.",
+     "doi": "10.1016/j.rcpeng.2021.10.002",
+     "url": "https://www.elsevier.es/es-revista-revista-colombiana-psiquiatria-english-edition--479-resumen-confirmatory-factor-analysis-family-apgar-S2530312021000990",
+     "anio": 2021,
+     "ciudad": "Santa Marta",
+     "poblacion": "Estudiantes de grados décimo y undécimo de colegios oficiales y privados",
+     "n": 1462,
+     "edad": "13-17 años; M = 16,0 (DE = 0,8)",
+     "confiabilidad": "α de Cronbach = 0,819; ω de McDonald = 0,820",
+     "validez": "AFC con buen ajuste unidimensional: χ² = 9,11 (gl = 5; p = 0,105); RMSEA = 0,024; CFI = 0,998; TLI = 0,996; cargas 0,561-0,770.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Resumen y resultados en elsevier.es (edición en inglés de la Revista Colombiana de Psiquiatría)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "El estudio clasifica como disfunción familiar las puntuaciones < 16 (76,1 % de la muestra), pero no es un punto de corte validado en este artículo. El resumen dice SMSR y los Resultados SRMR = 0,009."
+  },
+  {
+   "id": "audit",
+   "nombre": "Test de Identificación de Trastornos por Consumo de Alcohol",
+   "sigla": "AUDIT",
+   "constructo": "Consumo problemático de alcohol",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Ospina-Díaz, J. M., Manrique-Abril, F. G. y Ariza Riaño, N. E. (2012). Confiabilidad y dimensionalidad del Cuestionario para Identificación de Trastornos debidos al Consumo de Alcohol (AUDIT) en estudiantes universitarios de Tunja (Colombia). Salud Uninorte, 28(2), 276-282.",
+     "doi": null,
+     "url": "https://rcientificas.uninorte.edu.co/index.php/salud/article/download/978/3039/17571",
+     "anio": 2012,
+     "ciudad": "Tunja",
+     "poblacion": "Estudiantes universitarios de la sede central de la UPTC",
+     "n": 459,
+     "edad": "16-38 años; M = 21,15 (DE = 2,80)",
+     "confiabilidad": "α de Cronbach = 0,769",
+     "validez": "Análisis de componentes principales exploratorio: un solo factor (autovalor 3,54); sin análisis confirmatorio.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "PDF del artículo en la revista Salud Uninorte",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Validación parcial (confiabilidad y dimensionalidad), sin punto de corte. El artículo da 35,41 % de varianza explicada en Resultados y 57,95 % en el resumen."
+  },
+  {
+   "id": "bdi-ii",
+   "nombre": "Inventario de Depresión de Beck-II",
+   "sigla": "BDI-II",
+   "constructo": "Síntomas depresivos",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Maldonado-Avendaño, N., Castro-Osorio, R. y Cardona-Gómez, P. (2023). Propiedades psicométricas del Inventario de Depresión de Beck-II (BDI-II) en población universitaria colombiana. Revista Colombiana de Psiquiatría, 52(S1), S51-S59.",
+     "doi": "10.1016/j.rcp.2021.08.007",
+     "url": "https://www.elsevier.es/es-revista-revista-colombiana-psiquiatria-379-articulo-propiedades-psicometricas-del-inventario-depresion-S0034745021001499",
+     "anio": 2023,
+     "ciudad": "Bogotá",
+     "poblacion": "Estudiantes universitarios de una universidad privada (Universidad El Bosque)",
+     "n": 409,
+     "edad": "18-56 años; M = 21,03 (DE = 3,82)",
+     "confiabilidad": "α de Cronbach = 0,91",
+     "validez": "AFC: el bifactor con tres factores específicos (cognitivo, afectivo, somático) tuvo el mejor ajuste (RMSEA = 0,040; CFI = 0,984) y el de segundo orden fue más parsimonioso; correlación con el PANSI (r = 0,65 con factores de riesgo).",
+     "punto_corte": null,
+     "baremos": "El artículo indica que no reporta datos normativos de una población representativa.",
+     "fuente_datos": "Artículo completo en elsevier.es",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Publicado en línea en 2021 (año de la DOI) e incluido en el suplemento 1 de 2023. Usa rangos de gravedad (14-19 leve, 20-28 moderada, 29-63 grave), pero no los valida en esta muestra. El resumen da SRMR = 0,045 para el modelo de segundo orden y la tabla 4 da 0,052."
+  },
+  {
+   "id": "ces-d",
+   "nombre": "Escala del Centro de Estudios Epidemiológicos para la Depresión",
+   "sigla": "CES-D",
+   "constructo": "Síntomas depresivos",
+   "area": "clinica",
+   "items": 20,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Campo-Arias, A., Díaz-Martínez, L. A., Rueda-Jaimes, G. E., Cadena-Afanador, L. del P. y Hernández, N. L. (2007). Propiedades psicométricas de la escala CES-D en la población adulta colombiana. Revista Colombiana de Psiquiatría, 36(4), 664-674.",
+     "doi": null,
+     "url": "https://www.redalyc.org/pdf/806/80636407.pdf",
+     "anio": 2007,
+     "ciudad": "Bucaramanga",
+     "poblacion": "Adultos de población general urbana (muestreo aleatorio polietápico)",
+     "n": 266,
+     "edad": "18-65 años; M = 37,48 (DE = 12,92)",
+     "confiabilidad": "α de Cronbach = 0,87",
+     "validez": "Análisis factorial: cuatro factores que explican 50,3 % de la varianza (no apoya la unidimensionalidad); validez de criterio frente a la SCID-I con AUC = 0,90 (IC 95 %: 0,86-0,94).",
+     "punto_corte": "20 (sensibilidad 0,96; especificidad 0,73); con el corte convencional de 16: sensibilidad 0,98 y especificidad 0,58",
+     "baremos": null,
+     "fuente_datos": "PDF del artículo en Redalyc",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "El resumen en español reporta α = 0,86, mientras que Resultados y el resumen en inglés reportan 0,87."
+  },
+  {
+   "id": "dass-21",
+   "nombre": "Escalas de Depresión, Ansiedad y Estrés-21",
+   "sigla": "DASS-21",
+   "constructo": "Depresión, ansiedad y estrés",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Castillo-Díaz, M. A. y Henao Periañez, C. A. (2025). Dimensionality, reliability, invariance, and item analysis of the depression, anxiety, and stress scale-21 (DASS-21) in Honduran and Colombian university students. BMC Psychology, 13, 1413.",
+     "doi": "10.1186/s40359-025-03742-5",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12751876",
+     "anio": 2025,
+     "ciudad": "Cali",
+     "poblacion": "Estudiantes de dos universidades privadas de Cali (muestra colombiana de un estudio Honduras-Colombia)",
+     "n": 1159,
+     "edad": "M = 21,80 (DE = 4,67)",
+     "confiabilidad": "Muestra colombiana: ω de McDonald = 0,923 (depresión), 0,829 (ansiedad) y 0,880 (estrés)",
+     "validez": "AFC: mejor modelo de tres factores correlacionados (CFI = 0,994; TLI = 0,993; RMSEA = 0,073); invarianza configural, métrica y escalar entre Honduras y Colombia.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Artículo completo en PubMed Central",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Se detectó funcionamiento diferencial (DIF) uniforme en los ítems 2, 5, 6 y 8 entre países. El n corresponde solo a la muestra colombiana."
+  },
+  {
+   "id": "gad-7",
+   "nombre": "Escala de Trastorno de Ansiedad Generalizada-7",
+   "sigla": "GAD-7",
+   "constructo": "Síntomas de ansiedad generalizada",
+   "area": "clinica",
+   "items": 7,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Camargo, L., Herrera-Pino, J., Shelach, S., Soto-Añari, M., Porto, M. F., Alonso, M., González, M., Contreras, O., Caldichoury, N., Ramos-Henderson, M., Gargiulo, P. y López, N. (2023). GAD-7 Generalised Anxiety Disorder scale in Colombian medical professionals during the COVID-19 pandemic: Construct validity and reliability. Revista Colombiana de Psiquiatría (English Edition), 52(3), 245-250.",
+     "doi": "10.1016/j.rcpeng.2021.06.011",
+     "url": "https://www.elsevier.es/en-revista-revista-colombiana-psiquiatria-english-edition--479-articulo-gad-7-generalised-anxiety-disorder-scale-S2530312023000504",
+     "anio": 2023,
+     "ciudad": null,
+     "poblacion": "Médicos colombianos durante el confinamiento por COVID-19 (encuesta en línea)",
+     "n": 1030,
+     "edad": "M = 37,18 (DE = 8,24)",
+     "confiabilidad": "α de Cronbach = 0,920",
+     "validez": "Estructura unidimensional con los 7 ítems (cargas 0,76-0,92); AFC: RMSEA = 0,080; CFI = 0,995; SRMR = 0,053.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Artículo completo en elsevier.es (edición en inglés de la Revista Colombiana de Psiquiatría)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "El artículo menciona el corte ≥ 10 y una sensibilidad de 0,92 y especificidad de 0,83, pero son del estudio original en inglés, no de esta muestra colombiana. La varianza explicada aparece como 73 % en Resultados y 70 % en el resumen."
+  },
+  {
+   "id": "pcl-5",
+   "nombre": "Lista de chequeo del trastorno por estrés postraumático para el DSM-5",
+   "sigla": "PCL-5",
+   "constructo": "Síntomas de estrés postraumático",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Alejo, E. G. y Cuartas Arias, J. M. (2024). Validación de la lista de chequeo del trastorno por estrés postraumático (PCL-5) en adolescentes colombianos víctimas de adversidad. Diversitas, 20(2), 39-62.",
+     "doi": "10.15332/22563067.10709",
+     "url": "https://revistas.usantotomas.edu.co/index.php/diversitas/article/view/10709",
+     "anio": 2024,
+     "ciudad": null,
+     "poblacion": "Adolescentes colombianos con historial de adversidad",
+     "n": 278,
+     "edad": null,
+     "confiabilidad": "ω ordinal general = 0,93; ω ordinal por factor = 0,62-0,83",
+     "validez": "AFC de cinco modelos de TEPT (1, 4, 6 y 7 factores): el modelo híbrido tuvo el mejor ajuste (RMSEA = 0,0499; CFI = 0,984; TLI = 0,978).",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Resumen en la página de la revista Diversitas (Universidad Santo Tomás)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Año dudoso: los metadatos dan 2024 como fecha de emisión y la cita de la página dice 2025 (publicado en línea el 5 de marzo de 2025). No es una muestra específica de víctimas del conflicto armado."
+  },
+  {
+   "id": "phq-9",
+   "nombre": "Cuestionario de Salud del Paciente-9",
+   "sigla": "PHQ-9",
+   "constructo": "Síntomas depresivos (tamizaje de depresión)",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Cassiani-Miranda, C. A., Cuadros-Cruz, A. K., Torres-Pinzón, H., Scoppetta, O., Pinzón-Tarrazona, J. H., López-Fuentes, W. Y., Paez, A., Cabanzo-Arenas, D. F., Ribero-Marulanda, S. y Llanes-Amaya, E. R. (2021). Validity of the Patient Health Questionnaire-9 (PHQ-9) for depression screening in adult primary care users in Bucaramanga, Colombia. Revista Colombiana de Psiquiatría (English Edition), 50(1), 11-21.",
+     "doi": "10.1016/j.rcpeng.2019.09.002",
+     "url": "https://www.elsevier.es/en-revista-revista-colombiana-psiquiatria-english-edition--479-articulo-validity-patient-health-questionnaire-9-phq-9--S2530312021000254",
+     "anio": 2021,
+     "ciudad": "Bucaramanga",
+     "poblacion": "Adultos de 18 a 65 años usuarios de atención primaria (centros del ISABU)",
+     "n": 243,
+     "edad": "18-65 años; M = 34,05 (DE = 12,47)",
+     "confiabilidad": "α de Cronbach = 0,80; ω de McDonald = 0,81",
+     "validez": "Validez de criterio frente a diagnóstico clínico: AUC = 0,92 (IC 95 %: 0,880-0,963); el artículo no reporta estructura factorial.",
+     "punto_corte": "≥ 7 (sensibilidad 90,38 %; especificidad 81,68 %)",
+     "baremos": null,
+     "fuente_datos": "Artículo completo en elsevier.es (edición en inglés de la Revista Colombiana de Psiquiatría)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Es la DOI de la edición en inglés. El propio artículo da especificidad de 81,68 % en Resultados y de 83 % en la Discusión para el punto de corte ≥ 7."
+  },
+  {
+   "id": "pss-10",
+   "nombre": "Escala de Estrés Percibido-10",
+   "sigla": "PSS-10 (EEP-10)",
+   "constructo": "Estrés percibido",
+   "area": "clinica",
+   "items": 10,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Campo-Arias, A., Oviedo, H. C. y Herazo, E. (2014). Escala de Estrés Percibido-10: desempeño psicométrico en estudiantes de medicina de Bucaramanga, Colombia. Revista de la Facultad de Medicina, 62(3), 407-413.",
+     "doi": "10.15446/revfacmed.v62n3.43735",
+     "url": "https://revistas.unal.edu.co/index.php/revfacmed/article/view/43735",
+     "anio": 2014,
+     "ciudad": "Bucaramanga",
+     "poblacion": "Estudiantes de medicina",
+     "n": 366,
+     "edad": "18-30 años; M = 20,0 (DE = 1,9)",
+     "confiabilidad": "Escala total: α de Cronbach = 0,65; ω de McDonald = 0,68. Por dimensión: α y ω = 0,82 (distrés general) y 0,83 (capacidad de afrontamiento)",
+     "validez": "Análisis factorial exploratorio: dos dimensiones (distrés general, 35,3 % de varianza; capacidad de afrontamiento, 23,9 %) con correlación baja (r = -0,224).",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Página del artículo en la Revista de la Facultad de Medicina (UNAL)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Los autores concluyen que la escala total tiene baja consistencia interna y que sus dos dimensiones funcionan como escalas independientes."
+  },
+  {
+   "id": "rs-14",
+   "nombre": "Escala de Resiliencia de 14 ítems",
+   "sigla": "RS-14",
+   "constructo": "Resiliencia",
+   "area": "clinica",
+   "items": 14,
+   "autores_originales": "Wagnild (2009)",
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Bahamón, M. J., Javela, J. J., Trejos-Herrera, A. M., Cuesta-Guzmán, M., Ortega-Bechara, A., González-Gutierrez, O. y Sánchez-Villegas, M. (2026). Psychometric properties of the RS-14 Resilience Scale in victims of armed conflict and forced displacement. Clínica y Salud, 37, e260727.",
+     "doi": "10.5093/clh2026a13",
+     "url": "https://journals.copmadrid.org/clysa/art/clh2026a13",
+     "anio": 2026,
+     "ciudad": null,
+     "poblacion": "Adultos colombianos víctimas del conflicto armado y del desplazamiento forzado (registrados en la Unidad de Víctimas)",
+     "n": 613,
+     "edad": "18-65 años; M = 23,76 (DE = 6,22)",
+     "confiabilidad": "Escala total: α = 0,87; ω = 0,87",
+     "validez": "AFC: modelos de uno y dos factores con mal ajuste; el modelo final es unifactorial sin los ítems 5, 7 y 10 (CFI = 0,89; RMSEA = 0,08; SRMR = 0,04); CD-RISC-10 aplicado como medida convergente.",
+     "punto_corte": "Categorías por percentiles: muy bajo ≤ 46; bajo 47-57; medio 58-70; alto 71-74; muy alto ≥ 75",
+     "baremos": "Reporta categorías percentilares derivadas de esta muestra de víctimas (P10, P25, P75, P90, P95).",
+     "fuente_datos": "Artículo completo en la página de Clínica y Salud (Colegio Oficial de la Psicología de Madrid)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Inconsistencias internas: la confiabilidad del factor 1 aparece como ω = 0,85 en Método y 0,65 en Resultados, y el RMSEA final como 0,08 en Resultados y 0,008 en la Discusión. Las categorías percentilares dejan sin asignar el tramo P90-P95."
+  },
+  {
+   "id": "rosenberg",
+   "nombre": "Escala de Autoestima de Rosenberg",
+   "sigla": "RSES (ERA)",
+   "constructo": "Autoestima",
+   "area": "clinica",
+   "items": 10,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Pineda-Roa, C. A., Llinás-Solano, H., Manjarres-Jiménez, E., Salamanca-Camargo, Y., Villalobos-Galvis, F. H., Bahamón, M. J., Bello-Villanueva, A. M., Martínez-Chía, A. P. y Corredor-González, D. Y. (2023). Confiabilidad, dimensionalidad e invarianza de la Escala Rosenberg de autoestima en adolescentes colombianos. Universitas Psychologica, 22, 1-13.",
+     "doi": "10.11144/Javeriana.upsy22.cdie",
+     "url": "https://revistas.javeriana.edu.co/files-articulos/UPSY/22(2023)/6972640004/index.html",
+     "anio": 2023,
+     "ciudad": "Nariño (Pasto) y Boyacá",
+     "poblacion": "Adolescentes escolarizados de grados 6 a 11 de colegios públicos y privados",
+     "n": 725,
+     "edad": "11-19 años; M = 13,90 (DE = 1,82)",
+     "confiabilidad": "ω de McDonald = 0,78 (autoconfianza) y 0,65 (autodesprecio); ω = 0,81 para el total de 9 ítems",
+     "validez": "Análisis factorial confirmatorio: mejor ajuste para dos factores correlacionados (autoconfianza y autodesprecio, r = 0,44) sin el ítem 6 (RMSEA = 0,05; CFI = 0,96); invarianza estricta por sexo y parcial por región.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Artículo completo en HTML (Universitas Psychologica, Pontificia Universidad Javeriana)",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "El modelo final conserva 9 ítems (se elimina el ítem 6). No reporta α de Cronbach propio."
+  },
+  {
+   "id": "srq-24",
+   "nombre": "Cuestionario de Autorreporte de Síntomas",
+   "sigla": "SRQ-24",
+   "constructo": "Tamizaje de problemas de salud mental (ansiedad, depresión, psicosis)",
+   "area": "clinica",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Borrero, P., Montoya, E., Trujillo, N. y Gómez, D. (2026). Propiedades psicométricas del Self-Reporting Questionnaire (SRQ-24) en Colombia: Encuesta Nacional de Salud Mental 2015. Revista Colombiana de Psiquiatría.",
+     "doi": "10.1016/j.rcp.2026.04.002",
+     "url": "https://www.elsevier.es/es-revista-revista-colombiana-psiquiatria-379-articulo-propiedades-psicometricas-del-self-reporting-questionnaire-S0034745026000296",
+     "anio": 2026,
+     "ciudad": null,
+     "poblacion": "Muestra nacional representativa de adultos colombianos (Encuesta Nacional de Salud Mental 2015)",
+     "n": 10870,
+     "edad": null,
+     "confiabilidad": "α > 0,80 en los factores 1 y 2; α < 0,60 en el factor 3",
+     "validez": "Análisis factoriales exploratorio y confirmatorio estratificados por sexo: modelo de tres factores (ansiedad, depresión, psicosis) con buenos índices de ajuste, sin valores numéricos en el resumen.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Resumen en elsevier.es",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Artículo disponible en línea desde el 22 de septiembre de 2026, todavía sin volumen ni páginas. El resumen dice que identificaron puntos de corte con alta sensibilidad y especificidad, pero no da las cifras; revisar el texto completo."
+  },
+  {
+   "id": "zung-breve",
+   "nombre": "Escala breve de Zung para depresión",
+   "sigla": "Zung breve (10 ítems)",
+   "constructo": "Síntomas depresivos (tamizaje de episodio depresivo mayor)",
+   "area": "clinica",
+   "items": 10,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Campo, A., Díaz, L. A. y Rueda, G. E. (2006). Validez de la escala breve de Zung para tamizaje del episodio depresivo mayor en la población general de Bucaramanga, Colombia. Biomédica, 26(3), 415-423.",
+     "doi": null,
+     "url": "https://www.redalyc.org/pdf/843/84332611.pdf",
+     "anio": 2006,
+     "ciudad": "Bucaramanga",
+     "poblacion": "Adultos de población general urbana",
+     "n": 266,
+     "edad": "18-65 años; M = 37,4 (DE = 13,1)",
+     "confiabilidad": "α de Cronbach = 0,803 (versión breve); 0,832 (versión original de 20 ítems)",
+     "validez": "Un factor principal que explica 36,6 % de la varianza (KMO = 0,835); AUC = 0,898.",
+     "punto_corte": "Puntuación de 20 (sensibilidad 95,5 %; especificidad 70,3 %); el texto leído no aclara la dirección del corte",
+     "baremos": null,
+     "fuente_datos": "PDF del artículo en Redalyc",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Versión de 10 ítems construida a partir de los 20 originales (ítems 1, 3, 8, 9, 10, 11, 12, 13, 16 y 19)."
+  },
+  {
+   "id": "aq-buss-perry",
+   "nombre": "Cuestionario de Agresión de Buss y Perry",
+   "sigla": "AQ",
+   "constructo": "Agresividad (física, verbal, ira y hostilidad)",
+   "area": "forense",
+   "items": 20,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Chahín-Pinzón, N., Lorenzo-Seva, U. y Vigil-Colet, A. (2012). Características psicométricas de la adaptación colombiana del Cuestionario de Agresividad de Buss y Perry en una muestra de preadolescentes y adolescentes de Bucaramanga. Universitas Psychologica, 11(3), 979-988.",
+     "doi": "10.11144/Javeriana.upsy11-3.cpac",
+     "url": "https://revistas.javeriana.edu.co/index.php/revPsycho/article/view/1079",
+     "anio": 2012,
+     "ciudad": "Bucaramanga",
+     "poblacion": "Estudiantes de 4.º a 11.º grado de tres colegios del área metropolitana",
+     "n": 535,
+     "edad": "8 a 16 años (M = 12,74; DE = 2,111)",
+     "confiabilidad": "α de Cronbach (muestra total): total 0,82; agresión física 0,75; verbal 0,58; ira 0,58; hostilidad 0,62",
+     "validez": "AFC del modelo de cuatro factores: CFI = 0,92; NFI = 0,90; RMSEA = 0,049 (IC 90 % 0,044-0,057).",
+     "punto_corte": null,
+     "baremos": "No reporta baremos; solo descriptivos por sexo y grupo de edad.",
+     "fuente_datos": "Texto completo en PDF de Universitas Psychologica; DOI tomado de la página del artículo en la revista.",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Adaptación colombiana de la versión española reducida de 20 ítems (física 7, verbal 4, ira 4, hostilidad 5), tipo Likert de cinco opciones. Los autores advierten que solo la escala física y el total son adecuados en todas las edades y desaconsejan usar las demás subescalas antes de los 12 años."
+  },
+  {
+   "id": "icu",
+   "nombre": "Inventario de Rasgos de Insensibilidad Emocional (Inventory of Callous-Unemotional Traits)",
+   "sigla": "ICU",
+   "constructo": "Rasgos de insensibilidad emocional (callous-unemotional) en niños y adolescentes",
+   "area": "forense",
+   "items": 17,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Arango-Tobón, O. E., Pinilla-Monsalve, G. D., Grisales-Aguirre, A. M., Gómez-Tabares, A. S. y Carmona-Cardona, C. A. (2022). Consistency and validity of the inventory of callous-unemotional traits in a multi-centric community sample. Heliyon, 8(6), e09789.",
+     "doi": "10.1016/j.heliyon.2022.e09789",
+     "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9253348",
+     "anio": 2022,
+     "ciudad": "Madrid (Cundinamarca), Bucaramanga, Manizales, Palmira, Bello y La Estrella",
+     "poblacion": "Escolares neurotípicos de seis colegios y grupos con antecedentes clínicos internalizantes (54) y externalizantes (64)",
+     "n": 1021,
+     "edad": "9 a 18 años",
+     "confiabilidad": "α = 0,78 (adaptación colombiana de 17 ítems)",
+     "validez": "AFC con ajuste satisfactorio para una estructura bifactorial (modelo C), invariante por sexo; los grupos clínicos puntuaron más alto que los neurotípicos.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Artículo en PubMed Central; volumen, número y número de artículo tomados del registro MEDLINE en BVS (mdl-35800728).",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Se incluye como instrumento de interés forense porque no se encontró una validación colombiana publicada de HCR-20, SAVRY, CBCA ni otro instrumento de riesgo de violencia (los estudios hallados eran revisiones o muestras chilenas). El ICU es una medida de rasgos asociados a la psicopatía juvenil, no un instrumento de valoración de riesgo. n = 903 neurotípicos + 118 clínicos; la versión original tiene 24 ítems."
+  },
+  {
+   "id": "pcl-r",
+   "nombre": "Escala de Psicopatía de Hare Revisada",
+   "sigla": "PCL-R",
+   "constructo": "Psicopatía (rasgos interpersonales-afectivos y desviación social)",
+   "area": "forense",
+   "items": 20,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Ruiz, J. I. (2006). Adaptación de la escala PCL-R 20 para evaluación de rasgos psicopáticos en una muestra carcelaria. Avances en Medición, 4, 61-72.",
+     "doi": null,
+     "url": "https://www.humanas.unal.edu.co/lab_psicometria/download_file/view/148/248",
+     "anio": 2006,
+     "ciudad": "Bogotá",
+     "poblacion": "Hombres sindicados (sin condena en firme) de la Cárcel Distrital de Bogotá",
+     "n": 72,
+     "edad": "17 a 51 años (M = 24,5; DE = 7,16)",
+     "confiabilidad": "α de Cronbach = 0,87; dos mitades de Guttman = 0,7566; interjueces: r de Pearson = 0,920 (total), Kappa = 0,701",
+     "validez": "Análisis de componentes principales con tres factores, estructura parecida pero no idéntica a la de Hare; consumo de drogas y detención juvenil previa se asociaron con más desviación social.",
+     "punto_corte": "No se definió un punto de corte adaptado; ningún puntaje de la muestra llegó a 30 (máximo observado 24).",
+     "baremos": null,
+     "fuente_datos": "Texto completo en PDF del Laboratorio de Psicometría de la Universidad Nacional de Colombia.",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Adaptación por entrevista a partir de una versión previa en español. Los tamaños de muestra de la confiabilidad interjueces son inconsistentes en el artículo (n = 31, 41 o 43)."
+  },
+  {
+   "id": "cbcl",
+   "nombre": "Lista de Chequeo de Conducta Infantil (Child Behavior Checklist 4-18)",
+   "sigla": "CBCL/4-18",
+   "constructo": "Problemas emocionales y conductuales (internalizantes y externalizantes) en niños y adolescentes",
+   "area": "infantil",
+   "items": 112,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Agudelo-Hernández, F., Vélez-Botero, H. y Guapacha-Montoya, M. (2023). Propiedades psicométricas del Child Behavior Checklist 4-18 (CBCL/4-18) en una muestra semiurbana y rural de Caldas en el 2021. Médicas UIS, 36(3), 145-162.",
+     "doi": "10.18273/revmed.v36n3-2023014",
+     "url": "https://revistas.uis.edu.co/index.php/revistamedicasuis/article/download/14945/13289/102627",
+     "anio": 2023,
+     "ciudad": null,
+     "poblacion": "Cuidadores que informaron sobre niños y adolescentes escolarizados de zonas semiurbanas (47,62 %) y rurales (52,38 %) de Aranzazu, Anserma, Pácora y Viterbo (Caldas)",
+     "n": 859,
+     "edad": "6 a 18 años",
+     "confiabilidad": "α de Cronbach = 0,94 (escala total); internalizante 0,830; externalizante 0,878; problemas sociales 0,570; problemas de pensamiento 0,700; problemas de atención 0,740",
+     "validez": "Validez de contenido por cinco jueces (V de Aiken ≥ 0,80 en los diez criterios) y correlaciones significativas entre ítems, subescalas, escalas y puntaje total.",
+     "punto_corte": null,
+     "baremos": "No reporta baremos ni puntos de corte.",
+     "fuente_datos": "Texto completo en PDF de la revista Médicas UIS.",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Versión en español para padres (adaptación de García et al., 1997, según el artículo). El artículo figura como 2023 en la cita y 2022 en el encabezado; tiene algunas discrepancias entre texto y tablas."
+  },
+  {
+   "id": "eni",
+   "nombre": "Evaluación Neuropsicológica Infantil",
+   "sigla": "ENI",
+   "constructo": "Desarrollo neuropsicológico infantil (funciones cognitivas)",
+   "area": "infantil",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Rosselli Cock, M., Matute Villaseñor, E., Ardila Ardila, A., Botero Gómez, V. E., Tangarife Salazar, G. A., Echevarría Pulido, S. E., Arbeláez Giraldo, C., Mejía Quintero, M., Méndez Losado, L. C., Villa Hurtado, P. C. y Ocampo Agudelo, P. (2004). Evaluación Neuropsicológica Infantil (ENI): batería para la evaluación de niños entre 5 y 16 años de edad. Estudio normativo colombiano. Revista de Neurología, 38(8), 720-731.",
+     "doi": "10.33588/rn.3808.2003400",
+     "url": "https://www.imrpress.com/journal/rn/38/8/10.33588/rn.3808.2003400",
+     "anio": 2004,
+     "ciudad": "Manizales",
+     "poblacion": "Niños escolarizados (92 niños y 160 niñas)",
+     "n": 252,
+     "edad": "5 a 16 años",
+     "confiabilidad": null,
+     "validez": "A 21 participantes se les aplicó también el WISC-R; algunas subpruebas de la ENI correlacionaron con subpruebas del WISC-R (el resumen no da coeficientes).",
+     "punto_corte": null,
+     "baremos": "El objetivo del estudio fue obtener normas colombianas de la ENI; se hallaron diferencias significativas entre grupos de edad en la mayoría de subpruebas y diferencias por sexo en habilidades visoperceptuales, visoconstructivas, espaciales y numéricas.",
+     "fuente_datos": "Resumen en IMR Press (editor actual de Revista de Neurología); orden de autores tomado del registro bibliográfico de la Bayerische Staatsbibliothek (bib-bvb.de).",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": null
+  },
+  {
+   "id": "sdq",
+   "nombre": "Cuestionario de Capacidades y Dificultades",
+   "sigla": "SDQ",
+   "constructo": "Problemas emocionales y de conducta y conducta prosocial en niños y adolescentes",
+   "area": "infantil",
+   "items": null,
+   "autores_originales": null,
+   "acceso": "libre",
+   "acceso_fuente": "https://www.sdqinfo.org/",
+   "validaciones": [],
+   "notas": "Licencia (sdqinfo.org): las versiones en papel pueden descargarse y fotocopiarse sin costo por individuos u organizaciones sin ánimo de lucro, siempre que no se cobre a las familias; el SDQ tiene derechos de autor y no puede modificarse; no se permite crear ni distribuir versiones electrónicas ni traducciones sin autorización previa. No se encontró una validación colombiana publicada en revista que pudiera verificarse: el único estudio colombiano hallado (Gaviria González et al., Universidad Católica de Oriente, adolescentes del Oriente Antioqueño, n = 912) es un artículo derivado de un trabajo de grado, sin revista ni DOI en el documento leído. Los demás estudios encontrados son de Chile y Uruguay."
+  },
+  {
+   "id": "mmse",
+   "nombre": "Examen Mental Abreviado (Mini-Mental State Examination)",
+   "sigla": "MMSE",
+   "constructo": "Tamizaje de deterioro cognitivo y demencia",
+   "area": "neuropsicologia",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Rosselli, D., Ardila, A., Pradilla, G., Morillo, L., Bautista, L., Rey, O. y Camacho, M. (2000). El examen mental abreviado (Mini-Mental State Examination) como prueba de selección para el diagnóstico de demencia: estudio poblacional colombiano. Revista de Neurología, 30(5), 428-432.",
+     "doi": "10.33588/rn.3005.99125",
+     "url": "https://experts.mcmaster.ca/scholarly-works/812003",
+     "anio": 2000,
+     "ciudad": null,
+     "poblacion": "Residentes urbanos y rurales de cinco regiones de Colombia de 50 años o más (estudio GENECO); cerca del 55 % con tres años de escolaridad o menos",
+     "n": 1611,
+     "edad": "≥ 50 años",
+     "confiabilidad": null,
+     "validez": "Se comparó una versión en español del MMSE con el diagnóstico de demencia por neurólogos según criterios DSM-IV.",
+     "punto_corte": "El resumen no da el valor numérico del punto de corte; sensibilidad 92,3 % y especificidad 53,7 %.",
+     "baremos": null,
+     "fuente_datos": "Resumen en LILACS/BVS (mdl-10775968) y en el portal Perfiles y Capacidades de la Javeriana; autores y DOI tomados de la ficha de McMaster Experts.",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Prevalencia de demencia ajustada por edad de 8,1 por mil en ≥ 50 años y 34,2 por mil en ≥ 75 años. Un artículo de Acta Colombiana de Psicología (Cantor y Avendaño, 2016) afirma que el MMSE es el único instrumento en Colombia con valores normativos estratificados por edad, sin citar aquí esa fuente normativa."
+  },
+  {
+   "id": "moca",
+   "nombre": "Evaluación Cognitiva Montreal",
+   "sigla": "MoCA",
+   "constructo": "Deterioro cognitivo leve y demencia",
+   "area": "neuropsicologia",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Pedraza, O. L., Salazar, A. M., Sierra, F. A., Soler, D., Castro, J., Castillo, P., Hernández, A. y Piñeros, C. (2016). Confiabilidad, validez de criterio y discriminante del Montreal Cognitive Assessment (MoCA) test, en un grupo de adultos de Bogotá. Acta Médica Colombiana, 41(4), 221-228.",
+     "doi": null,
+     "url": "https://www.redalyc.org/pdf/1631/163149123004.pdf",
+     "anio": 2016,
+     "ciudad": "Bogotá",
+     "poblacion": "Adultos autónomos de la comunidad mayores de 50 años, sin enfermedad neuropsiquiátrica ni institucionalización",
+     "n": 1174,
+     "edad": "> 50 años (mediana 68; RIC 62-74)",
+     "confiabilidad": "α de Cronbach = 0,851; test-retest (coeficiente de Lin) = 0,62 (IC 95 % 0,55-0,68)",
+     "validez": "Validez de criterio moderada con el MMSE (r de Spearman = 0,65); área bajo la curva ROC de 0,76 para DCL y 0,81 para demencia.",
+     "punto_corte": "Normal vs. DCL: 20/21 según el resumen, 21/22 según la tabla 5 y la discusión (sensibilidad 72,9 %, especificidad 64,2 %); DCL vs. demencia: 17/18 (sensibilidad 79,2 %, especificidad 61,4 %). La discusión propone cortes por escolaridad: 21/22 (primaria o menos), 23/24 (bachillerato), 24/25 (universitaria).",
+     "baremos": null,
+     "fuente_datos": "Texto completo en PDF de Redalyc. En la fase II regresaron 426 participantes para el test-retest. El artículo tiene inconsistencias internas en el punto de corte normal/DCL (resumen vs. tablas).",
+     "verificado": "2026-12-12"
+    },
+    {
+     "referencia": "Gil, L., Ruiz de Sánchez, C., Gil, F., Romero, S. J. y Pretelt Burgos, F. (2015). Validation of the Montreal Cognitive Assessment (MoCA) in Spanish as a screening tool for mild cognitive impairment and mild dementia in patients over 65 years old in Bogotá, Colombia. International Journal of Geriatric Psychiatry, 30(6), 655-662.",
+     "doi": null,
+     "url": "https://perfilesycapacidades.javeriana.edu.co/es/publications/validation-of-the-montreal-cognitive-assessment-moca-in-spanish-a/",
+     "anio": 2015,
+     "ciudad": "Bogotá",
+     "poblacion": "109 pacientes (26 con DCL, 83 con demencia leve) y 84 personas sanas de la comunidad, mayores de 65 años",
+     "n": 193,
+     "edad": "> 65 años",
+     "confiabilidad": "Buena consistencia interna y confiabilidad interobservador (el resumen no da cifras)",
+     "validez": "Los autores reportan validez de contenido y concluyen que el MoCA-S es una herramienta válida de tamizaje para DCL y demencia leve.",
+     "punto_corte": "≥ 23 (sensibilidad 76,0 % para DCL y 92,7 % para demencia leve; especificidad 79,8 %)",
+     "baremos": null,
+     "fuente_datos": "Resumen en el portal Perfiles y Capacidades de la Pontificia Universidad Javeriana. El DOI no aparecía en la página leída.",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Dos validaciones bogotanas con puntos de corte distintos (≥ 23 en Gil et al., 2015; 21/22 o según escolaridad en Pedraza et al., 2016)."
+  },
+  {
+   "id": "neuronorma-colombia",
+   "nombre": "Neuronorma Colombia (batería neuropsicológica co-normalizada)",
+   "sigla": "Neuronorma.Co",
+   "constructo": "Funcionamiento neuropsicológico en adultos (memoria, lenguaje, funciones ejecutivas, atención, visoconstrucción)",
+   "area": "neuropsicologia",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Espitia, A. y Duarte, L. (2024). Neuronorma Colombia: contributions and methodological characteristics. Neurología (English Edition), 39(1), 10-19.",
+     "doi": "10.1016/j.nrleng.2023.12.001",
+     "url": "https://elsevier.es/en-revista-neurologia-english-edition--495-articulo-neuronorma-colombia-contributions-methodological-characteristics-S2173580823000627",
+     "anio": 2024,
+     "ciudad": null,
+     "poblacion": "Adultos cognitivamente sanos de Cundinamarca, Antioquia, Casanare y Boyacá (muestreo por conveniencia; 438 de 576 reclutados)",
+     "n": 438,
+     "edad": "50 a 90 años",
+     "confiabilidad": null,
+     "validez": "No se evaluó formalmente; los autores sostienen que la co-normalización fortalece la validez y señalan subrepresentación de mujeres y de grupos étnicos y rurales.",
+     "punto_corte": null,
+     "baremos": "Sí: datos normativos colombianos para una batería de 12 pruebas, en 10 grupos de edad superpuestos de 10 años, con ajuste por escolaridad mediante regresión y puntuaciones escalares (media 10, DE 3).",
+     "fuente_datos": "Página del artículo en Elsevier (resumen y secciones de métodos y resultados).",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Diseño multicéntrico co-normalizado; incluye la Neuronorma Work Unit para generar perfiles gráficos de desempeño."
+  },
+  {
+   "id": "bateria-riesgo-psicosocial",
+   "nombre": "Batería de Instrumentos para la Evaluación de Factores de Riesgo Psicosocial",
+   "sigla": null,
+   "constructo": "Factores de riesgo psicosocial intralaboral, extralaboral y estrés",
+   "area": "organizacional",
+   "items": null,
+   "autores_originales": "Ministerio de la Protección Social y Pontificia Universidad Javeriana (Subcentro de Seguridad Social y Riesgos Profesionales), 2010",
+   "acceso": "libre",
+   "acceso_fuente": "https://cancilleria.gov.co/normograma/compilacion/docs/resolucion_mtra_2764_2022.htm",
+   "validaciones": [
+    {
+     "referencia": "Ministerio de la Protección Social y Pontificia Universidad Javeriana. (2010). Batería de instrumentos para la evaluación de factores de riesgo psicosocial. Ministerio de la Protección Social.",
+     "doi": null,
+     "url": "https://www.fondoriesgoslaborales.gov.co/documents/publicaciones/estudios/Bateria-riesgo-psicosocial-1.pdf",
+     "anio": 2010,
+     "ciudad": null,
+     "poblacion": "Trabajadores afiliados al Sistema General de Riesgos Profesionales de seis regiones y cuatro sectores económicos (1.576 respondieron la forma A y 784 la forma B)",
+     "n": 2360,
+     "edad": null,
+     "confiabilidad": "α de Cronbach = 0,957 para el cuestionario general forma A (intralaboral + extralaboral, 154 ítems) y 0,944 para la forma B (128 ítems); cuestionario extralaboral α = 0,88",
+     "validez": "Análisis factorial (factores principales, rotación promax) confirmó las agrupaciones de ítems (forma A: 19 dimensiones y 24 factores; forma B: 16 dimensiones y 22 factores); correlaciones de Spearman entre dimensiones, dominios y total apoyan la validez de constructo.",
+     "punto_corte": null,
+     "baremos": "Sí: baremos colombianos en percentiles para el cuestionario intralaboral, separados para la forma A (jefaturas, profesionales y técnicos) y la forma B (auxiliares y operarios); el manual indica que también hay baremos para el cuestionario extralaboral.",
+     "fuente_datos": "Manual oficial de la batería en fondoriesgoslaborales.gov.co (parte 1: muestra, validez y baremos; parte 2: alfas de Cronbach).",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Cuestionario intralaboral: forma A con 123 ítems y forma B con 97 ítems; cuestionario extralaboral con 31 ítems. La Resolución 2764 de 2022 del Ministerio del Trabajo la adopta como de obligatorio cumplimiento y establece que los instrumentos son 'de libre acceso y no tienen costo alguno para los usuarios', pero prohíbe modificaciones 'de forma ni de fondo' y menciona sanciones por no garantizar los derechos de autor o por su reproducción o comercialización. La batería se publica en https://www.fondoriesgoslaborales.gov.co/publicaciones/estudios/. Una batería distinta (JCQ + ERI) fue estandarizada por Gómez, Segura, Castrillón y Perilla (2016) en Acta Colombiana de Psicología, 19(2), 221-238, DOI 10.14718/ACP.2016.19.2.10, con 16.095 trabajadores colombianos."
+  },
+  {
+   "id": "mbi",
+   "nombre": "Inventario de Burnout de Maslach",
+   "sigla": "MBI",
+   "constructo": "Síndrome de burnout (agotamiento, cinismo/despersonalización, eficacia)",
+   "area": "organizacional",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Simancas-Pallares, M. A., Fortich Mesa, N. y González Martínez, F. D. (2017). Validity and internal consistency of the Maslach Burnout Inventory in dental students from Cartagena, Colombia. Revista Colombiana de Psiquiatría (English Edition), 46(2), 103-109.",
+     "doi": "10.1016/j.rcpeng.2017.05.009",
+     "url": "https://www.elsevier.es/pt-revista-revista-colombiana-psiquiatria-english-edition--479-articulo-validity-internal-consistency-maslach-burnout-S2530312017300267",
+     "anio": 2017,
+     "ciudad": "Cartagena",
+     "poblacion": "Estudiantes de odontología (versión MBI-Student Survey)",
+     "n": 886,
+     "edad": "Media 20,42 ± 2,8 años",
+     "confiabilidad": "α de Cronbach = 0,806 (total); factores: 0,839, 0,859 y 0,871",
+     "validez": "Tres factores que explican el 56,6 % de la varianza; AFC: χ² = 926,036, gl = 85, RMSEA = 0,106 (IC 90 % 0,100-0,112), CFI = 0,947, TLI = 0,934; los autores juzgan el ajuste pobre.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Página del artículo en Elsevier (resumen y sección de resultados).",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Validación de la versión para estudiantes (MBI-SS), no de la versión para trabajadores. Se citó la edición en inglés de la revista, que es la que se leyó."
+  },
+  {
+   "id": "cd-risc-10",
+   "nombre": "Escala de Resiliencia de Connor-Davidson, versión de 10 ítems",
+   "sigla": "CD-RISC 10",
+   "constructo": "Resiliencia",
+   "area": "salud",
+   "items": 10,
+   "autores_originales": "Connor y Davidson (2003)",
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Riveros Munévar, F., Bernal Vargas, L., Bohórquez Borda, D., Vinaccia Alpi, S. y Quiceno, J. M. (2016). Validez de constructo y confiabilidad del Connor-Davidson Resilience Scale (CD-RISC 10) en población colombiana con enfermedades crónicas. Salud & Sociedad, 7(2), 130-137.",
+     "doi": null,
+     "url": "https://www.redalyc.org/pdf/4397/439747576001.pdf",
+     "anio": 2016,
+     "ciudad": "Villavicencio",
+     "poblacion": "Adultos con enfermedades crónicas (hipertensión, VIH, miastenia gravis, hemofilia, lupus, diabetes tipo II, cáncer)",
+     "n": 52,
+     "edad": null,
+     "confiabilidad": "α de Cronbach = 0,818 (resumen); 0,823 en Resultados",
+     "validez": "Análisis factorial exploratorio (KMO = 0,740): solución unidimensional forzada; sin análisis confirmatorio.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "PDF del artículo en Redalyc",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Los autores lo presentan como estudio preliminar, con muestra pequeña (n = 52). La autoría original (Connor y Davidson, 2003) aparece citada en el artículo de Bahamón et al. (2026) sobre la RS-14."
+  },
+  {
+   "id": "ryff",
+   "nombre": "Escala de Bienestar Psicológico de Ryff",
+   "sigla": null,
+   "constructo": "Bienestar psicológico (autoaceptación, relaciones positivas, autonomía, dominio del entorno, propósito, crecimiento personal)",
+   "area": "social",
+   "items": 22,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Salas-Picón, W. M. y Avendaño-Prieto, B. L. (2021). Adaptación de la escala de bienestar psicológico de Ryff con una muestra de sobrevivientes del conflicto armado colombiano. Revista Criminalidad, 63(3), 229-244.",
+     "doi": "10.47741/17943108.307",
+     "url": "https://pjenlinea3.poder-judicial.go.cr/biblioteca/uploads/Archivos/Articulo/Dialnet-AdaptacionDeLaEscalaDeBienestarPsicologicoDeRyffCo-8454614.pdf",
+     "anio": 2021,
+     "ciudad": null,
+     "poblacion": "Sobrevivientes del conflicto armado colombiano (n = 297, 18-78 años) y población general (n = 200, 18-69 años)",
+     "n": 497,
+     "edad": "18 a 78 años",
+     "confiabilidad": "α de Cronbach = 0,69; ω de McDonald = 0,70 (modelo final de 22 ítems)",
+     "validez": "AFC del modelo C en sobrevivientes: χ² Satorra-Bentler = 223,32, gl = 179, CFI = 0,93, TLI = 0,91, RMSEA = 0,02.",
+     "punto_corte": "89,5 (sensibilidad 0,92; especificidad 0,62; área ROC 0,75)",
+     "baremos": null,
+     "fuente_datos": "Texto completo en PDF (copia de Dialnet alojada en la biblioteca del Poder Judicial de Costa Rica).",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": "Escala adaptada de 22 ítems en seis dimensiones, construida a partir de las versiones de 39 ítems (Van Dierendonck, 2004) y 29 ítems (Díaz et al., 2006). Otra validación colombiana, en 733 adolescentes de 13 a 18 años (Bahamón et al., 2020, Archivos Venezolanos de Farmacología y Terapéutica, 39(3)), no reporta los coeficientes en el resumen leído."
+  },
+  {
+   "id": "swls",
+   "nombre": "Escala de Satisfacción con la Vida",
+   "sigla": "SWLS",
+   "constructo": "Satisfacción global con la vida",
+   "area": "social",
+   "items": null,
+   "autores_originales": null,
+   "acceso": null,
+   "acceso_fuente": null,
+   "validaciones": [
+    {
+     "referencia": "Ruiz, F. J., Suárez-Falcón, J. C., Flórez, C. L., Odriozola-González, P., Tovar, D., López-González, S. y Baeza-Martín, R. (2019). Validity of the Satisfaction with Life Scale in Colombia and factorial equivalence with Spanish data. Revista Latinoamericana de Psicología, 51(2), 58-65.",
+     "doi": "10.14349/RLP.2019.V51.N2.1",
+     "url": "https://portalcientifico.uned.es/documentos/5f45a5f929995275ce4cba3c?lang=en",
+     "anio": 2019,
+     "ciudad": null,
+     "poblacion": "Estudiantes universitarios, población general y muestra clínica colombianas (más 1.057 participantes españoles para la equivalencia factorial)",
+     "n": 1587,
+     "edad": null,
+     "confiabilidad": "α global = 0,89",
+     "validez": "Modelo unifactorial con buen ajuste (RMSEA = 0,052; CFI = 0,99; NNFI = 0,99); invarianza métrica y escalar entre países y por sexo en Colombia; la muestra clínica puntuó más bajo.",
+     "punto_corte": null,
+     "baremos": null,
+     "fuente_datos": "Resumen en el Portal Científico de la UNED.",
+     "verificado": "2026-12-12"
+    }
+   ],
+   "notas": null
+  }
+ ]
+}

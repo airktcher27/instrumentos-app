@@ -1,0 +1,52 @@
+name: Buscar validaciones nuevas
+
+on:
+  schedule:
+    - cron: "17 11 * * 1"   # lunes 6:17 a. m. en Bogotá
+  workflow_dispatch:
+    inputs:
+      fuentes:
+        description: "Fuentes (openalex, scielo, unal)"
+        default: "openalex,scielo,unal"
+
+permissions:
+  contents: write
+
+concurrency:
+  group: buscar
+  cancel-in-progress: false
+
+jobs:
+  buscar:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Pruebas
+        run: python -m unittest discover -s pruebas
+      - name: Buscar
+        id: buscar
+        run: |
+          python scripts/buscar.py --fuentes "${{ github.event.inputs.fuentes || 'openalex,scielo,unal' }}" | tee salida.txt
+          grep '^nuevos=' salida.txt >> "$GITHUB_OUTPUT" || echo "nuevos=0" >> "$GITHUB_OUTPUT"
+      - name: Guardar
+        run: |
+          git config user.name "instrumentos-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add datos/candidatos.json
+          if git diff --cached --quiet; then echo "Sin cambios"; exit 0; fi
+          git commit -m "Candidatos: ${{ steps.buscar.outputs.nuevos }} nuevos"
+          git pull --rebase
+          git push
+      - name: Avisar por ntfy (opcional)
+        if: ${{ steps.buscar.outputs.nuevos != '0' }}
+        env:
+          NTFY_TEMA: ${{ secrets.NTFY_TEMA }}
+        run: |
+          if [ -z "$NTFY_TEMA" ]; then echo "Sin tema de ntfy: no aviso"; exit 0; fi
+          curl -s -H "Title: Instrumentos" -H "Tags: books" \
+            -H "Click: https://${{ github.repository_owner }}.github.io/instrumentos-app/#revisar" \
+            -d "${{ steps.buscar.outputs.nuevos }} artículos nuevos para revisar" "https://ntfy.sh/$NTFY_TEMA"
