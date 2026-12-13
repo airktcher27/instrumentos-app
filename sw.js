@@ -1,5 +1,5 @@
 // Instrumentos · funciona sin internet con la última versión que abriste.
-const CACHE = "instrumentos-0.2.1";
+const CACHE = "instrumentos-0.2.2";
 const BASE = ["./", "index.html", "css/temas.css", "css/base.css", "css/estilos.css", "css/gatitos.css", "js/app.js", "js/datos.js",
   "js/apariencia.js", "js/comun/crypto.js", "js/comun/documento.js", "js/comun/errors.js", "js/comun/github.js", "js/comun/merge.js",
   "js/comun/store.js", "js/comun/sync.js", "img/icono.svg", "datos/catalogo.json", "datos/candidatos.json",

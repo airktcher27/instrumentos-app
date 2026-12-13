@@ -3,7 +3,7 @@ import { crearDocumento, ESTADOS } from "./comun/documento.js";
 import { aplicarApariencia, estiloCompartido, temaDispositivo, guardarTema, opcionesEstilo } from "./estilos-app.js";
 import * as D from "./datos.js";
 
-const VERSION = "0.2.1";
+const VERSION = "0.2.2";
 // Capa común de movimiento (js/movimiento.js, script clásico con defer). Si no cargó, todo funciona igual sin animar.
 const MV = () => window.Movimiento;
 const $ = (s, r = document) => r.querySelector(s);
