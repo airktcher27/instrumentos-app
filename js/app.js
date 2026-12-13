@@ -3,7 +3,7 @@ import { crearDocumento, ESTADOS } from "./comun/documento.js";
 import { aplicarApariencia, estiloCompartido, temaDispositivo, guardarTema, opcionesEstilo } from "./estilos-app.js";
 import * as D from "./datos.js";
 
-const VERSION = "0.2.0";
+const VERSION = "0.2.1";
 // Capa común de movimiento (js/movimiento.js, script clásico con defer). Si no cargó, todo funciona igual sin animar.
 const MV = () => window.Movimiento;
 const $ = (s, r = document) => r.querySelector(s);
@@ -130,11 +130,12 @@ window.addEventListener("hashchange", () => {
   const r = ruta();
   const clave = r.vista + "/" + (r.id || "");
   const antes = (anterior || "catalogo/").split("/")[0];
+  const nueva = clave !== anterior;
   const cambio = () => {
     pintar();
-    if (clave !== anterior && r.vista !== "catalogo") window.scrollTo({ top: 0, behavior: "instant" });
+    if (nueva && r.vista !== "catalogo") window.scrollTo({ top: 0, behavior: "instant" });
   };
-  if (clave !== anterior && r.vista !== antes && MV()) {
+  if (nueva && r.vista !== antes && MV()) {
     MV().transicion(cambio, { direccion: ORDEN_VISTA[r.vista] < ORDEN_VISTA[antes] ? "atras" : undefined });
   } else cambio();
   anterior = clave;
