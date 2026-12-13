@@ -1,9 +1,11 @@
 // Instrumentos · arranque, datos, sincronización, ajustes y vistas.
 import { crearDocumento, ESTADOS } from "./comun/documento.js";
-import { aplicarApariencia, estiloCompartido, temaDispositivo, guardarTema, opcionesEstilo } from "./apariencia.js";
+import { aplicarApariencia, estiloCompartido, temaDispositivo, guardarTema, opcionesEstilo } from "./estilos-app.js";
 import * as D from "./datos.js";
 
-const VERSION = "0.1.0";
+const VERSION = "0.2.0";
+// Capa común de movimiento (js/movimiento.js, script clásico con defer). Si no cargó, todo funciona igual sin animar.
+const MV = () => window.Movimiento;
 const $ = (s, r = document) => r.querySelector(s);
 const $$ = (s, r = document) => [...r.querySelectorAll(s)];
 const esc = (s) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -123,11 +125,18 @@ function pintar() {
   else if (vista === "editar") pintarEditor(id);
 }
 let anterior = null;
+const ORDEN_VISTA = { catalogo: 0, ficha: 1, revisar: 2, editar: 3 };
 window.addEventListener("hashchange", () => {
   const r = ruta();
-  pintar();
   const clave = r.vista + "/" + (r.id || "");
-  if (clave !== anterior && r.vista !== "catalogo") window.scrollTo({ top: 0 });
+  const antes = (anterior || "catalogo/").split("/")[0];
+  const cambio = () => {
+    pintar();
+    if (clave !== anterior && r.vista !== "catalogo") window.scrollTo({ top: 0, behavior: "instant" });
+  };
+  if (clave !== anterior && r.vista !== antes && MV()) {
+    MV().transicion(cambio, { direccion: ORDEN_VISTA[r.vista] < ORDEN_VISTA[antes] ? "atras" : undefined });
+  } else cambio();
   anterior = clave;
 });
 
@@ -162,6 +171,11 @@ function pintarCatalogo() {
   pintarLista();
 }
 
+// Repinta la lista; si ya está a la vista, las tarjetas se acomodan con movimiento (efecto 9).
+function viva(contenedor, cambio) {
+  if (MV() && contenedor.offsetParent !== null && contenedor.children.length) MV().reordenar(contenedor, cambio);
+  else cambio();
+}
 function pintarLista() {
   const m = marcas();
   const lista = D.ordenar(D.filtrar(todos(), filtros, m), filtros.orden);
@@ -170,11 +184,11 @@ function pintarLista() {
     $("#lista").innerHTML = `<p class="vacio">Nada coincide. Prueba con otra palabra o quita algún filtro. Si te falta una prueba, <a href="#editar">agrégala</a>.</p>`;
     return;
   }
-  $("#lista").innerHTML = lista.map((i) => {
+  viva($("#lista"), () => { $("#lista").innerHTML = lista.map((i) => {
     const vals = i.validaciones || [];
     const anio = D.ultimoAnio(i);
     const fav = m.get(i.id)?.favorito;
-    return `<a class="tarjeta instrumento" href="#ficha/${encodeURIComponent(i.id)}">
+    return `<a class="tarjeta instrumento mv-vivo mv-aparece" data-mv-id="${esc(i.id)}" href="#ficha/${encodeURIComponent(i.id)}">
       <div class="fila-sup"><span class="sigla">${esc(i.sigla || i.nombre)}</span>
         <button class="estrella" data-favorito="${esc(i.id)}" aria-pressed="${!!fav}" title="${fav ? "Quitar de favoritos" : "Marcar como favorito"}">${fav ? "★" : "☆"}</button></div>
       ${i.sigla ? `<span class="nombre">${esc(i.nombre)}</span>` : ""}
@@ -186,7 +200,7 @@ function pintarLista() {
         ${insigniaAcceso(i.acceso)}
         ${i.origen !== "catalogo" ? `<span class="insignia propio">${i.origen === "propio" ? "Agregado por ti" : "Editado por ti"}</span>` : ""}
       </div></a>`;
-  }).join("");
+  }).join(""); });
 }
 
 $("#buscar").addEventListener("input", (e) => { filtros.texto = e.target.value; guardarFiltros(); pintarLista(); });
@@ -225,7 +239,7 @@ function pintarFicha(id) {
       ["Ciudad o región", v.ciudad], ["Población", v.poblacion], ["Muestra", v.n != null ? `n = ${numero(v.n)}` : null], ["Edad", v.edad],
       ["Confiabilidad", v.confiabilidad], ["Validez", v.validez], ["Punto de corte", v.punto_corte], ["Baremos colombianos", v.baremos],
     ];
-    return `<div class="tarjeta validacion">
+    return `<div class="tarjeta validacion mv-aparece">
       <h3>${esc(v.ciudad || "Colombia")}${v.anio ? ` · ${esc(v.anio)}` : ""}</h3>
       <p class="referencia">${esc(v.referencia || "Referencia sin completar")}${doi ? ` <a href="${esc(doi)}" target="_blank" rel="noopener">${esc(doi)}</a>` : ""}</p>
       <dl class="datos">${filas.map(([k, val]) => `<dt>${k}</dt><dd>${dato(val)}</dd>`).join("")}</dl>
@@ -330,12 +344,12 @@ function pintarRevisar() {
     return;
   }
   const porId = new Map(todos().map((i) => [i.id, i]));
-  $("#candidatos").innerHTML = lista.map((x) => {
+  viva($("#candidatos"), () => { $("#candidatos").innerHTML = lista.map((x) => {
     const ins = x.instrumento && porId.get(x.instrumento);
     const p = x.pistas || {};
     const url = urlSegura(x.url) || D.enlaceDoi(x.doi);
     const chips = [p.n && `n = ${numero(p.n)}`, p.alfa && `α ${p.alfa}`, p.omega && `ω ${p.omega}`, p.menciona_baremos && "menciona baremos"].filter(Boolean);
-    return `<div class="tarjeta candidato">
+    return `<div class="tarjeta candidato mv-aparece" data-mv-id="${esc(x.id)}">
       <h3>${esc(x.titulo)}</h3>
       <div class="meta">${esc((x.autores || []).slice(0, 4).join(", "))}${(x.autores || []).length > 4 ? " y otros" : ""}${x.anio ? ` · ${esc(x.anio)}` : ""}${x.revista ? ` · ${esc(x.revista)}` : ""}</div>
       <div class="pie" style="display:flex;gap:6px;flex-wrap:wrap">
@@ -350,7 +364,7 @@ function pintarRevisar() {
         <a class="boton primario" href="#editar/${encodeURIComponent(ins ? ins.id : "")}?candidato=${encodeURIComponent(x.id)}">${ins ? `Agregar al ${esc(ins.sigla || ins.nombre)}` : "Pasar al catálogo"}</a>
         <button class="boton fantasma" data-descartar="${esc(x.id)}">Descartar</button>
       </div></div>`;
-  }).join("");
+  }).join(""); });
 }
 $("#candidatos").addEventListener("click", (e) => {
   const b = e.target.closest("[data-descartar]");
@@ -486,23 +500,36 @@ const TEXTO_SYNC = {
   [ESTADOS.SIN_CONFIGURAR]: "Sin conectar", [ESTADOS.BLOQUEADO]: "Falta contraseña", [ESTADOS.SINCRONIZADO]: "Sincronizado",
   [ESTADOS.PENDIENTE]: "Guardando…", [ESTADOS.SINCRONIZANDO]: "Sincronizando…", [ESTADOS.ERROR]: "Error", [ESTADOS.SIN_CONEXION]: "Sin conexión",
 };
+// Avisos arriba de la vista: entran y salen con movimiento (efecto 6); si el aviso no cambió, no se vuelve a pintar.
+function ponerAvisos(html) {
+  const caja = $("#avisos");
+  if (caja.dataset.html === html) return;
+  caja.dataset.html = html;
+  const viejos = [...caja.children];
+  if (MV()) viejos.forEach((el) => MV().quitar(el)); else viejos.forEach((el) => el.remove());
+  if (html) caja.insertAdjacentHTML("beforeend", html);
+}
+// Al quedar sincronizado, el punto se vuelve un check que se dibuja (efecto 12).
+const CHECK_SYNC = `<svg class="check-sync" viewBox="0 0 12 12" aria-hidden="true"><path class="mv-trazo" pathLength="1" d="M2.4 6.4l2.4 2.4 4.8-5.2"/></svg>`;
 function pintarEstadoSync(e, mensaje) {
   const b = $("#boton-sync");
+  const antes = b.dataset.estado;
   b.dataset.estado = e;
+  const icono = $(".icono-sync", b);
+  if (icono && e !== antes) icono.innerHTML = e === ESTADOS.SINCRONIZADO ? CHECK_SYNC : `<span class="punto"></span>`;
   $(".texto", b).textContent = TEXTO_SYNC[e] || e;
   b.title = mensaje || TEXTO_SYNC[e] || "";
-  const avisos = $("#avisos");
   if (e === ESTADOS.ERROR) {
-    avisos.innerHTML = `<div class="aviso alerta"><p><b>No se pudo sincronizar.</b> ${esc(mensaje)} Tus datos siguen guardados en este dispositivo.</p>
-      <button class="boton" data-accion-app="reintentar">Reintentar</button></div>`;
+    ponerAvisos(`<div class="aviso alerta mv-aviso"><p><b>No se pudo sincronizar.</b> ${esc(mensaje)} Tus datos siguen guardados en este dispositivo.</p>
+      <button class="boton" data-accion-app="reintentar">Reintentar</button></div>`);
   } else if (e === ESTADOS.BLOQUEADO) {
-    avisos.innerHTML = `<div class="aviso alerta"><p>${esc(mensaje || "Escribe tu contraseña de cifrado para sincronizar en este dispositivo.")}</p>
-      <button class="boton primario" data-accion-app="desbloquear">Escribir contraseña</button></div>`;
+    ponerAvisos(`<div class="aviso alerta mv-aviso"><p>${esc(mensaje || "Escribe tu contraseña de cifrado para sincronizar en este dispositivo.")}</p>
+      <button class="boton primario" data-accion-app="desbloquear">Escribir contraseña</button></div>`);
   } else if (e === ESTADOS.SIN_CONFIGURAR && !datos.ajustes.avisoSyncOculto && (datos.propios.length || datos.marcas.length)) {
-    avisos.innerHTML = `<div class="aviso"><p>Tus favoritos, notas e instrumentos agregados están solo en este dispositivo. Conecta tu repo privado <code>instrumentos-datos</code> para tenerlos también en el PC o el celular.</p>
+    ponerAvisos(`<div class="aviso mv-aviso"><p>Tus favoritos, notas e instrumentos agregados están solo en este dispositivo. Conecta tu repo privado <code>instrumentos-datos</code> para tenerlos también en el PC o el celular.</p>
       <button class="boton primario" data-accion-app="conectar">Conectar</button>
-      <button class="boton fantasma" data-accion-app="ocultar-aviso-sync">Después</button></div>`;
-  } else avisos.innerHTML = "";
+      <button class="boton fantasma" data-accion-app="ocultar-aviso-sync">Después</button></div>`);
+  } else ponerAvisos("");
   if ($("#dialogo-ajustes").open) pintarAjustesSync();
 }
 
@@ -510,13 +537,14 @@ let temporizadorToast;
 function toast(texto, { deshacer = null } = {}) {
   document.querySelector(".toast")?.remove();
   const t = document.createElement("div");
-  t.className = "toast";
+  t.className = "toast mv-aviso";
+  const quitar = () => (MV() ? MV().quitar(t) : t.remove());
   t.setAttribute("role", "status");
   t.innerHTML = `<span>${esc(texto)}</span>${deshacer ? "<button>Deshacer</button>" : ""}`;
-  if (deshacer) $("button", t).onclick = () => { deshacer(); t.remove(); };
+  if (deshacer) $("button", t).onclick = () => { deshacer(); quitar(); };
   (document.querySelector("dialog[open]") || document.body).append(t);
   clearTimeout(temporizadorToast);
-  temporizadorToast = setTimeout(() => t.remove(), deshacer ? 6000 : 3000);
+  temporizadorToast = setTimeout(quitar, deshacer ? 6000 : 3000);
 }
 
 document.addEventListener("click", (e) => {
@@ -526,7 +554,7 @@ document.addEventListener("click", (e) => {
       case "conectar": abrirConectar(); break;
       case "desbloquear": case "reintentar": case "sincronizar-ya": sync.sincronizar({ interactivo: true }); break;
       case "olvidar-clave": if (confirm("¿Olvidar la contraseña en este dispositivo? Se pedirá otra vez al sincronizar.")) sync.olvidarContrasena(); break;
-      case "ocultar-aviso-sync": datos.ajustes.avisoSyncOculto = true; guardar(); $("#avisos").innerHTML = ""; break;
+      case "ocultar-aviso-sync": datos.ajustes.avisoSyncOculto = true; guardar(); ponerAvisos(""); break;
       case "desconectar": if (confirm("¿Desconectar este dispositivo de GitHub? Tus datos siguen aquí y en GitHub; solo deja de sincronizar.")) sync.desconectar(); break;
     }
   }
@@ -550,11 +578,19 @@ $("#boton-sync").addEventListener("click", () => (sync.estado === ESTADOS.SIN_CO
 function pintarAjustesApariencia() {
   for (const b of $("#opciones-tema").children) b.setAttribute("aria-pressed", String(b.dataset.tema === temaDispositivo()));
   $("#opciones-estilo").innerHTML = opcionesEstilo(datos.ajustes.estilo);
+  $("#seccion-tono").hidden = datos.ajustes.estilo !== "sobrio";
+  if (window.Apariencia) {
+    window.Apariencia.pintarTonos($("#opciones-tono"));
+    window.Apariencia.pintarMovimiento($("#opciones-movimiento"));
+  }
 }
+// El estilo y el modo nuevos se extienden en círculo desde el botón (efecto 11).
+const conCirculo = (e, cambio) => (MV() ? MV().cambiarTema(e, cambio) : cambio());
 $("#opciones-estilo").addEventListener("click", (e) => {
   const b = e.target.closest("[data-estilo]");
   if (!b) return;
-  datos.ajustes.estilo = aplicarApariencia(b.dataset.estilo);
+  datos.ajustes.estilo = b.dataset.estilo;
+  conCirculo(e, () => { datos.ajustes.estilo = aplicarApariencia(b.dataset.estilo); });
   guardar();
   pintarAjustesApariencia();
 });
@@ -562,7 +598,7 @@ $("#opciones-tema").addEventListener("click", (e) => {
   const b = e.target.closest("[data-tema]");
   if (!b) return;
   guardarTema(b.dataset.tema);
-  aplicarApariencia(datos.ajustes.estilo);
+  conCirculo(e, () => aplicarApariencia(datos.ajustes.estilo));
   pintarAjustesApariencia();
 });
 $("#boton-csv").addEventListener("click", () => descargar(`instrumentos-${hoy()}.csv`, D.aCsv(D.ordenar(todos())), "text/csv;charset=utf-8"));

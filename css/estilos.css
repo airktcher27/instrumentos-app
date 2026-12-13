@@ -47,6 +47,12 @@ textarea {
 /* Tarjeta de instrumento */
 .instrumento { display: flex; flex-direction: column; gap: 6px; text-decoration: none; color: inherit; cursor: pointer; transition: border-color .15s; }
 .instrumento:hover { border-color: var(--acento); }
+/* Tarjeta que se levanta (mv-vivo) y aparece al llegar (mv-aparece): una sola lista de transiciones para que no se pisen. */
+.instrumento.mv-vivo,
+html.mv-js:not([data-movimiento="apagado"]) .instrumento.mv-vivo.mv-aparece {
+  transition: opacity var(--dur-4) var(--ease-salida), translate var(--dur-3) var(--ease-salida),
+              scale var(--dur-1) var(--ease-salida), box-shadow var(--dur-2) ease, border-color .15s;
+}
 .instrumento .fila-sup { display: flex; gap: 8px; align-items: baseline; }
 .instrumento .sigla { font-family: var(--font-display); font-size: 21px; font-weight: 600; line-height: 1.15; }
 .instrumento .nombre { font-size: 13.5px; color: var(--texto-2); }
@@ -60,6 +66,10 @@ textarea {
 .insignia.comercial, .insignia.restringido { background: color-mix(in srgb, var(--cuidado) 18%, transparent); color: var(--cuidado); }
 .insignia.propio { background: var(--acento-suave); color: var(--texto); }
 .insignia.fuente { background: transparent; border-color: var(--borde); }
+
+/* Estado de sincronización: punto, o check que se dibuja al quedar sincronizado */
+.icono-sync { display: inline-flex; align-items: center; justify-content: center; width: 12px; height: 12px; }
+.check-sync { width: 12px; height: 12px; fill: none; stroke: var(--bien); stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
 
 /* Ficha */
 .ficha-cabeza { display: flex; gap: 12px; align-items: flex-start; flex-wrap: wrap; margin-bottom: 6px; }
